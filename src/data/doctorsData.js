@@ -2,25 +2,25 @@
 export const DOCTORS_DATA = [
   {
     id: "doc-1",
-    name: "Dr. Tanishq Kamboj",
-    speciality: "Cardiologist",
+    name: "Dr. Shorya Singla",
+    speciality: "Dermatologist",
     rating: 4.9,
     reviews: 142,
-    experience: "12 years",
-    fee: 800,
+    experience: "14 years",
+    fee: 1200,
     availableToday: true,
-    bio: "Senior interventional cardiologist specializing in preventative cardiac care, hypertension management, and non-invasive heart screenings."
+    bio: "Clinical dermatologist experienced in treating eczema, acne vulgaris, psoriasis, and cosmetic dermatology solutions."
   },
   {
     id: "doc-2",
-    name: "Dr. Shorya Singla",
-    speciality: "Dermatologist",
+    name: "Dr. Tanishq Kamboj",
+    speciality: "Cardiologist",
     rating: 4.4,
     reviews: 98,
-    experience: "8 years",
-    fee: 650,
+    experience: "10 years",
+    fee: 850,
     availableToday: false,
-    bio: "Clinical dermatologist experienced in treating eczema, acne vulgaris, psoriasis, and cosmetic dermatology solutions."
+    bio: "Experienced Senior Cardiologist specializing in heart diseases, cardiac care, and cardiovascular health."
   },
   {
     id: "doc-3",
