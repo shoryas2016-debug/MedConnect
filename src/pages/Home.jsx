@@ -32,11 +32,11 @@ export function Home() {
 
   const matchingDoctors = query
     ? DOCTORS_DATA.filter(
-        (doc) =>
-          doc.name.toLowerCase().includes(query) ||
-          doc.speciality.toLowerCase().includes(query) ||
-          (doc.bio && doc.bio.toLowerCase().includes(query))
-      ).slice(0, 4)
+      (doc) =>
+        doc.name.toLowerCase().includes(query) ||
+        doc.speciality.toLowerCase().includes(query) ||
+        (doc.bio && doc.bio.toLowerCase().includes(query))
+    ).slice(0, 4)
     : [];
 
   const matchingSpecialities = query
@@ -289,11 +289,11 @@ export function Home() {
               <div className="widget-doc-item">
                 <div className="widget-avatar">👨‍⚕️</div>
                 <div className="widget-doc-info">
-                  <strong>Dr. Tanishq Kamboj</strong>
-                  <span>Senior Cardiologist • 12 yrs exp</span>
+                  <strong>Dr. Shorya Singla</strong>
+                  <span>Dermatologist • 12 yrs exp</span>
                 </div>
                 <Link
-                  to="/appointment?doctor=Dr.%20Tanishq%20Kamboj"
+                  to="/appointment?doctor=Dr.%20Shorya%20Singla"
                   className="widget-book-btn"
                 >
                   Book Slot
@@ -303,13 +303,13 @@ export function Home() {
               <div className="widget-doc-item">
                 <div className="widget-avatar">👩‍⚕️</div>
                 <div className="widget-doc-info">
-                  <strong>Dr. Shorya Singla</strong>
-                  <span>Dermatologist & Skin Care</span>
+                  <strong>Dr. Tanishq Kamboj</strong>
+                  <span>Senior Cardiologist</span>
                 </div>
                 <Link
-                  to="/appointment?doctor=Dr.%20Shorya%20Singla"
-                  className="widget-book-btn"
-                >
+                  to="/appointment?doctor=Dr.%20Tanishq%20Kamboj"
+
+                  className="widget-book-btn" >
                   Book Slot
                 </Link>
               </div>

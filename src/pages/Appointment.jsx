@@ -6,8 +6,8 @@ import { SelectField } from "../components/common/SelectField";
 import { Button } from "../components/common/Button";
 
 const DOCTOR_LIST = [
-  { name: "Dr. Tanishq Kamboj", speciality: "Cardiologist" },
   { name: "Dr. Shorya Singla", speciality: "Dermatologist" },
+  { name: "Dr. Tanishq Kamboj", speciality: "Cardiologist" },
   { name: "Dr. Mohit Thakur", speciality: "Neurologist" },
   { name: "Dr. Gurarpan Singh", speciality: "Dentist" },
   { name: "Dr. Riya Sharma", speciality: "Gynecologist" },
