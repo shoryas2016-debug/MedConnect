@@ -1,5 +1,4 @@
 /**
- * [Rubric 55-60: Reusable Input Components & Validation Strategies]
  * Reusable text/number/date/password input component with validation error display.
  */
 export function InputField({

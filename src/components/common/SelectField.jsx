@@ -1,5 +1,4 @@
 /**
- * [Rubric 55-60: Reusable Input Components]
  * Reusable dropdown component with label and validation error.
  */
 export function SelectField({

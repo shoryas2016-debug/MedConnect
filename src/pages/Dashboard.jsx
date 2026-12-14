@@ -17,8 +17,7 @@ const TIME_OPTIONS = [
 ];
 
 /**
- * [Rubric 49-54: Mini Project: Dashboard & State Architecture]
- * [Rubric 67-72: CRUD App Workflows (Create, Read, Update, Delete)]
+ * Patient dashboard for viewing, rescheduling, and cancelling appointments.
  */
 export function Dashboard() {
   const {
@@ -266,7 +265,7 @@ export function Dashboard() {
         </div>
       )}
 
-      {/* [Rubric 67-72: CRUD Update Modal] */}
+      {/* Reschedule Modal */}
       {editingAppointment && (
         <Modal
           isOpen={Boolean(editingAppointment)}
@@ -328,7 +327,7 @@ export function Dashboard() {
         </Modal>
       )}
 
-      {/* [Rubric 67-72: CRUD Delete Confirmation Modal] */}
+      {/* Cancel Confirmation Modal */}
       {deleteConfirmId && (
         <Modal
           isOpen={Boolean(deleteConfirmId)}

@@ -19,14 +19,7 @@ import NotFound from "./pages/NotFound";
 import "./App.css";
 
 /**
- * MedConnect - Healthcare & Doctor Appointment Single Page Application (SPA)
- * Key features for 3rd semester demonstration:
- * 1. React Router (Multi-page SPA navigation with dynamic breadcrumbs)
- * 2. React Context API (Global state management for appointments, user auth & toasts)
- * 3. Appointment Booking & Form Validation (Controlled inputs with regex checks)
- * 4. Patient Dashboard with full CRUD (Create, Read, Update/Reschedule, Delete/Cancel)
- * 5. Health & Wellness tracker (Water intake goal, daily habits & BMI calculator)
- * 6. Doctors Directory (Live debounced search, department filters & profile modal)
+ * MedConnect - Healthcare & Doctor Appointment Single Page Application
  */
 function App() {
   return (

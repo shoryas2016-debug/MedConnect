@@ -1,8 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 
 /**
- * [Rubric: Navigation layout & page structure]
- * Breadcrumbs indicator to assist user orientation across the multi-page SPA.
+ * Breadcrumbs indicator for route navigation.
  */
 export function Breadcrumbs() {
   const location = useLocation();

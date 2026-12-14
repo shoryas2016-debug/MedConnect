@@ -1,8 +1,7 @@
 # 🩺 MedConnect — React Healthcare Portal & Appointment System
 
 > **Healthcare Made Simple, Connected & Modern**  
-> A clean single-page application (SPA) built with **React 19**, **Vite**, **React Router 7**, and the **React Context API**.  
-> Designed and structured to be simple, clean, and easily presentable for a **3rd Semester Web Technologies / Frontend Project**.
+> A single-page application (SPA) built with **React 19**, **Vite**, **React Router 7**, and the **React Context API**.
 
 ---
 
@@ -60,8 +59,11 @@ npm run dev
 # 3. Open the URL shown in terminal (usually http://localhost:5173) in your browser
 ```
 
-### Production Build & Lint Check
+### Production Build, Lint & Tests
 ```bash
+# Run unit & integration tests
+npm test
+
 # Check code quality (0 warnings, 0 errors)
 npm run lint
 
@@ -103,6 +105,11 @@ MedConnect2_Completed/
 │   ├── 📂 hooks/
 │   │   └── useDebounce.js        # Custom hook for search input debouncing
 │   │
+│   ├── 📂 test/
+│   │   ├── setupTests.js         # Vitest + Testing Library setup
+│   │   ├── components.test.jsx   # Unit/UI tests for common components & hooks
+│   │   └── appWorkflows.test.jsx # Integration tests for Doctors, Booking & Dashboard
+│   │
 │   ├── 📂 pages/
 │   │   ├── Home.jsx              # Landing page with hero, search, specialities & services
 │   │   ├── Doctors.jsx           # Doctor directory with department filters & modal
@@ -120,28 +127,3 @@ MedConnect2_Completed/
 ├── package.json
 └── README.md
 ```
-
----
-
-## 🎓 3rd Semester Viva / Presentation Guide
-
-Here are the most frequently asked viva questions and exact answers you can give:
-
-### 1. What is the difference between Local State and Global State in this project?
-- **Local State (`useState`)**: Used for data specific to a single component that doesn't need to be shared across pages (e.g. search keyword in `Doctors.jsx`, form inputs in `Appointment.jsx`, modal open/close states).
-- **Global State (`createContext` & `useContext`)**: Used for data that multiple pages need access to (e.g. the list of booked appointments is displayed in `Dashboard.jsx`, created in `Appointment.jsx`, and its count is shown in `Navbar.jsx`).
-
-### 2. How are CRUD operations implemented in MedConnect?
-- **Create**: In `Appointment.jsx`, the user submits the form; `addAppointment()` generates a unique ID and appends the new booking to the array in `AppContext.jsx`.
-- **Read**: In `Dashboard.jsx`, `appointments.map()` iterates through the array and renders an appointment card for each visit.
-- **Update**: In `Dashboard.jsx`, clicking "Reschedule" opens a modal where date and time can be modified, calling `updateAppointment(id, updatedData)`.
-- **Delete**: In `Dashboard.jsx`, clicking "Cancel" prompts a confirmation modal and triggers `cancelAppointment(id)`, which uses `.filter()` to remove the appointment from state.
-
-### 3. Why did you use `localStorage`?
-- React state is in-memory and resets when the browser refreshes. By syncing our appointments array to `localStorage` inside a `useEffect` hook, the user's booked appointments persist even if they reload the page or close the tab.
-
-### 4. What is Debouncing and why is it used?
-- In `Doctors.jsx`, debouncing (`useDebounce`) waits for 350 milliseconds after the user stops typing before executing the filter. This prevents executing filter functions on every single keystroke, improving performance.
-
-### 5. How does Single Page Application (SPA) routing work?
-- `react-router-dom` intercepts URL changes in the browser. Instead of requesting a new HTML page from a server, it dynamically swaps out React components inside `<Routes>` while maintaining fast transitions and client-side state.

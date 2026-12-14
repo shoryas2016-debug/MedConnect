@@ -41,8 +41,7 @@ function getTodayString() {
 }
 
 /**
- * [Rubric 55-60: Form Handling in React, Validation Strategies, Reusable Input Components]
- * [Rubric 49-54: Context API & Global State Integration (Appointment CRUD - Create)]
+ * Appointment booking page with controlled form validation and global state integration.
  */
 export function Appointment() {
   const [searchParams] = useSearchParams();

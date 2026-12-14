@@ -1,11 +1,10 @@
 import { useState, useEffect } from "react";
 
 /**
- * [Rubric 67-72: Debounce Pattern]
- * Custom hook that delays updating the debounced value until after 
+ * Custom hook that delays updating the debounced value until after
  * the user has stopped typing for the specified delay.
- * 
- * @param {any} value - The input value to debounce (e.g. search term)
+ *
+ * @param {any} value - The input value to debounce
  * @param {number} delay - Delay in milliseconds (default: 400ms)
  * @returns {any} The debounced value
  */

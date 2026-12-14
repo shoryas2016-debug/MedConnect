@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { Button } from "../components/common/Button";
 
 /**
- * [Rubric: Navigation layout & page structure, Multi-page SPA design]
  * 404 Not Found fallback page.
  */
 export function NotFound() {

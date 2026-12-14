@@ -81,7 +81,7 @@ export function Doctors() {
         </span>
       </div>
 
-      {/* [Rubric 61-66: Tabs Pattern] */}
+      {/* Filter Tabs */}
       <div className="filter-tabs-container">
         <div className="filter-tabs" role="tablist">
           <button
@@ -114,7 +114,7 @@ export function Doctors() {
         </div>
       </div>
 
-      {/* [Rubric 61-66: Search, Filter & Sort Controls] */}
+      {/* Search, Filter & Sort Controls */}
       <div className="controls-toolbar">
         {/* Search input with Debounce */}
         <div className="search-box">
@@ -258,7 +258,7 @@ export function Doctors() {
         )}
       </div>
 
-      {/* [Rubric 61-66: Modal Pattern - Doctor Details Modal] */}
+      {/* Doctor Details Modal */}
       {modalDoctor && (
         <Modal
           isOpen={Boolean(modalDoctor)}

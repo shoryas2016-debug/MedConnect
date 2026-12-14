@@ -4,10 +4,7 @@ import { useApp } from "../context/useApp";
 import { DOCTORS_DATA } from "../data/doctorsData";
 
 /**
- * Modern, clean HealthTech home page for MedConnect.
- * Seamlessly integrates verified specialists, instant appointment booking,
- * patient dashboard, wellness tracker, and medical library into a clear,
- * student-friendly UI.
+ * Landing page for MedConnect featuring specialist search, departments, and services.
  */
 export function Home() {
   const { appointments } = useApp();

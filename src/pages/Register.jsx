@@ -20,9 +20,7 @@ const BLOOD_GROUPS = [
 const GENDER_OPTIONS = ["Male", "Female", "Other", "Prefer not to say"];
 
 /**
- * [Rubric 55-60 & 61-66: Mini Project: Registration Form with Validation]
- * Comprehensive multi-field patient registration demonstrating validation strategies,
- * touched field states, regex patterns, reusable inputs, and state integration.
+ * Patient registration form with field-level validation and profile state integration.
  */
 export function Register() {
   const navigate = useNavigate();
@@ -46,7 +44,6 @@ export function Register() {
   const [isSuccessModalOpen, setIsSuccessModalOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // Validation function embodying comprehensive validation strategies
   const validateField = (name, value, allValues = formData) => {
     switch (name) {
       case "fullName":

@@ -1,5 +1,4 @@
 /**
- * [Rubric 55-60: Reusable Input/Action Components]
  * Reusable Button component with variant styles and loading state.
  */
 export function Button({

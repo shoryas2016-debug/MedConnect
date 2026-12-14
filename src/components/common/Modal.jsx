@@ -1,8 +1,7 @@
 import { useEffect } from "react";
 
 /**
- * [Rubric 61-66: Modal Component Pattern]
- * Accessible modal dialog with backdrop blur, ESC key dismiss, and focus control.
+ * Accessible modal dialog with backdrop blur and ESC key dismiss.
  */
 export function Modal({ isOpen, onClose, title, children, footer }) {
   useEffect(() => {

@@ -1,8 +1,7 @@
 import { Link } from "react-router-dom";
 
 /**
- * [Rubric: Navigation layout & page structure]
- * Comprehensive standard footer component for MedConnect SPA.
+ * Standard footer component for MedConnect.
  */
 export function Footer() {
   return (

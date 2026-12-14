@@ -1,7 +1,6 @@
 import { useApp } from "../../context/useApp";
 
 /**
- * [Rubric 61-66: Toast Notifications]
  * Toast container that renders stacked global notification popups.
  */
 export function ToastContainer() {
